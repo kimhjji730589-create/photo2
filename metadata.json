@@ -1,0 +1,8 @@
+
+{
+  "name": "AI Studio Portrait",
+  "description": "Professional AI photo transformation service that turns casual photos into studio-quality resume portraits.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
